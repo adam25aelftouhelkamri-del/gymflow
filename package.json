@@ -1,0 +1,27 @@
+{
+  "name": "gymflow",
+  "version": "1.0.0",
+  "description": "Proyecto del módulo M07 – Desarrollo de interfaces (2.º DAM).",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adam25aelftouhelkamri-del/gymflow.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/adam25aelftouhelkamri-del/gymflow/issues"
+  },
+  "homepage": "https://github.com/adam25aelftouhelkamri-del/gymflow#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
